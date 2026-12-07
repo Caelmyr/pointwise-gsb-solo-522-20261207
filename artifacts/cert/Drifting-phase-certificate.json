@@ -1,0 +1,128 @@
+{
+  "format": "echo-dial-pair-certificate",
+  "version": 1,
+  "unit": "rad",
+  "sealId": "ED-EFC83399",
+  "source": "ED-EFC83399",
+  "bank": "Still",
+  "upstream": {
+    "sealId": "ED-EFC83399",
+    "clocks": [
+      2,
+      3
+    ],
+    "pulse": {
+      "kind": "Fast",
+      "clock": 1,
+      "material": 3
+    },
+    "order": {
+      "kind": "Fast",
+      "material": 3,
+      "flip": 1,
+      "startHeat": null,
+      "clocks": [
+        2,
+        3
+      ],
+      "deadline": 7,
+      "budget": 3
+    },
+    "frames": [
+      {
+        "clock": 2,
+        "i": 0.9123799999999999,
+        "q": 0,
+        "amplitude": 0.9123799999999999
+      },
+      {
+        "clock": 3,
+        "i": 0.7231946965973669,
+        "q": 0,
+        "amplitude": 0.7231946965973669
+      }
+    ]
+  },
+  "station": {
+    "key": "drift",
+    "name": "Drifting phase",
+    "serial": "DP-55"
+  },
+  "localReferences": [
+    0.12,
+    0.55
+  ],
+  "frames": [
+    {
+      "beat": 1,
+      "clock": 2,
+      "sourceI": 0.9123799999999999,
+      "sourceQ": 0,
+      "sourceAmplitude": 0.9123799999999999,
+      "localReference": 0.12,
+      "measured": {
+        "I": 0.9058187431803504,
+        "Q": -0.10922302368626423,
+        "amplitude": 0.9123799999999999,
+        "phase": -0.12
+      }
+    },
+    {
+      "beat": 2,
+      "clock": 3,
+      "sourceI": 0.7231946965973669,
+      "sourceQ": 0,
+      "sourceAmplitude": 0.7231946965973669,
+      "localReference": 0.55,
+      "measured": {
+        "I": 0.6165412130726394,
+        "Q": -0.37800463194182654,
+        "amplitude": 0.7231946965973669,
+        "phase": -0.55
+      }
+    }
+  ],
+  "readings": [
+    {
+      "frame": 0,
+      "clock": 2,
+      "reference": 0.12,
+      "I": 0.9058187431803504,
+      "Q": -0.10922302368626423,
+      "amplitude": 0.9123799999999999,
+      "phase": -0.12
+    },
+    {
+      "frame": 1,
+      "clock": 3,
+      "reference": 0.55,
+      "I": 0.6165412130726394,
+      "Q": -0.37800463194182654,
+      "amplitude": 0.7231946965973669,
+      "phase": -0.55
+    }
+  ],
+  "angleDifference": -0.4300000000000001,
+  "absoluteAngleDifference": 0.4300000000000001,
+  "angleTolerance": 0.25,
+  "verdict": "Rejected",
+  "verdictDetail": {
+    "source": "ED-EFC83399",
+    "status": "Rejected",
+    "amplitudes": [
+      0.9123799999999999,
+      0.7231946965973669
+    ],
+    "amplitudeOk": true,
+    "delta": -0.4300000000000001,
+    "absDelta": 0.4300000000000001,
+    "tolerance": 0.25,
+    "phaseOk": false,
+    "conjugateProduct": {
+      "re": 0.5997613956124466,
+      "im": -0.2750631851029053,
+      "angle": -0.4300000000000001
+    }
+  },
+  "pending": false
+}

@@ -1,0 +1,247 @@
+{
+  "consoleErrors": [],
+  "steps": {
+    "part1_soft_walks": {
+      "Still": {
+        "amps_after_flip": {
+          "4": 0.329989,
+          "5": 0.731112,
+          "6": 0.885842
+        },
+        "old_png": {
+          "suggested": "ED-3A79FC59-old.png",
+          "path": "/workspace/artifacts/png/still-old-bars.png",
+          "sha256": "e3fa0e876f28912a633f5ce73eabcf8fb0328d0de656881226b381091002f43f",
+          "bytes": 7744
+        },
+        "live_png": {
+          "suggested": "ED-3A79FC59-live.png",
+          "path": "/workspace/artifacts/png/still-live-wheels.png",
+          "sha256": "f97bf5bc5c0cf226f496a88fcebdbc419272613596b198370676539563efb4dc",
+          "bytes": 13320
+        },
+        "rotor_final": "Soft reversed at 3\nI 0.885842 · Q 0.000000 · amplitude 0.885842"
+      },
+      "Slip": {
+        "amps_after_flip": {
+          "4": 0.595423,
+          "5": 0.896616,
+          "6": 0.404056
+        },
+        "old_png": {
+          "suggested": "ED-64E80C09-old.png",
+          "path": "/workspace/artifacts/png/slip-old-bars.png",
+          "sha256": "e3fa0e876f28912a633f5ce73eabcf8fb0328d0de656881226b381091002f43f",
+          "bytes": 7744
+        },
+        "live_png": {
+          "suggested": "ED-64E80C09-live.png",
+          "path": "/workspace/artifacts/png/slip-live-wheels.png",
+          "sha256": "0a6c990e0f085df3110d489ff942ab44a9fa1f2656bb04bc17d0e0b6f56ba4a0",
+          "bytes": 15661
+        },
+        "rotor_final": "Soft reversed at 3\nI 0.404056 · Q -0.000000 · amplitude 0.404056"
+      }
+    },
+    "default_pair_plans": {
+      "captions": [
+        "Fast · reverse@1 · beats 2+3 · material 3 · true |S| 0.912380 / 0.723195",
+        "Soft · reverse@3 · warm@1 · beats 5+6 · material 1 · true |S| 0.731112 / 0.885842"
+      ],
+      "buttons": [
+        "Reserve Fast pair",
+        "Reserve Soft pair"
+      ],
+      "options": "2 mutually non-dominated pair orders · each binds one reversal and two adjacent real clocks · both true amplitudes ≥ .70."
+    },
+    "fast_after_adopt_job": "Fast pair reserved · real reversal at clock 1 · beats 2 + 3 · material 3\nBeat 1 · clock 2 · awaiting the real free clock\nBeat 2 · clock 3 · awaiting the real free clock",
+    "fast_frame1_job": "Fast pair reserved · real reversal at clock 1 · beats 2 + 3 · material 3\nBeat 1 · clock 2 · measured I 0.912380 Q 0.000000 · true amplitude 0.912380 ✓ ≥ .70\nBeat 2 · clock 3 · awaiting the real free clock\nFirst real frame stored. Save bench, reopen on a narrow screen, then advance the next clock.",
+    "frame1_bench": {
+      "id": "ED-EFC83399",
+      "version": "echo-dial-1",
+      "clock": 2,
+      "pairJob_clocks": [
+        2,
+        3
+      ],
+      "evidence0_amp": 0.9123799999999999,
+      "evidence1": null
+    },
+    "mobile_reopen_clock2_job": "Fast pair reserved · real reversal at clock 1 · beats 2 + 3 · material 3\nBeat 1 · clock 2 · measured I 0.912380 Q 0.000000 · true amplitude 0.912380 ✓ ≥ .70\nBeat 2 · clock 3 · awaiting the real free clock\nFirst real frame stored. Save bench, reopen on a narrow screen, then advance the next clock.",
+    "mobile_clock3_job": "Fast pair reserved · real reversal at clock 1 · beats 2 + 3 · material 3\nBeat 1 · clock 2 · measured I 0.912380 Q 0.000000 · true amplitude 0.912380 ✓ ≥ .70\nBeat 2 · clock 3 · measured I 0.723195 Q 0.000000 · true amplitude 0.723195 ✓ ≥ .70",
+    "after_pair_seal": {
+      "pair_status": "voucher ready",
+      "pair_job": "Fast pair reserved · real reversal at clock 1 · beats 2 + 3 · material 3\nBeat 1 · clock 2 · measured I 0.912380 Q 0.000000 · true amplitude 0.912380 ✓ ≥ .70\nBeat 2 · clock 3 · measured I 0.723195 Q 0.000000 · true amplitude 0.723195 ✓ ≥ .70",
+      "pair_run": "pair sealed · ED-EFC83399"
+    },
+    "voucher": {
+      "format": "echo-dial-pair-voucher",
+      "sealId": "ED-EFC83399",
+      "source": "ED-EFC83399",
+      "bank": "Still",
+      "clocks": [
+        2,
+        3
+      ]
+    },
+    "same_after_frame1_read": "Upstream ED-EFC83399 · Still · original clocks 2 and 3 · Fast reversal at 1\nSame phase SP-12 · local references (rad): 0.12 / 0.12\nFrame 1 · clock 2 · local ref 0.120000 rad · I 0.905819 · Q -0.109223 · |z| 0.912380\nFrame 2 · clock 3 · awaiting read with local reference 0.12 rad\nAngle difference pending — the second frame read is missing or blocked (Pending).",
+    "same_final": {
+      "status": "Accepted",
+      "local": "Upstream ED-EFC83399 · Still · original clocks 2 and 3 · Fast reversal at 1\nSame phase SP-12 · local references (rad): 0.12 / 0.12\nFrame 1 · clock 2 · local ref 0.120000 rad · I 0.905819 · Q -0.109223 · |z| 0.912380\nFrame 2 · clock 3 · local ref 0.120000 rad · I 0.717994 · Q -0.086575 · |z| 0.723195\nDirected phase difference from z₂·conj(z₁), wrapped to [−π,π]: 0.000000 rad · |Δ| 0.000000 ≤ .25 and both amplitudes ≥ .70 → Accepted."
+    },
+    "drift_final": {
+      "status": "Rejected",
+      "local": "Upstream ED-EFC83399 · Still · original clocks 2 and 3 · Fast reversal at 1\nDrifting phase DP-55 · local references (rad): 0.12 / 0.55\nFrame 1 · clock 2 · local ref 0.120000 rad · I 0.905819 · Q -0.109223 · |z| 0.912380\nFrame 2 · clock 3 · local ref 0.550000 rad · I 0.616541 · Q -0.378005 · |z| 0.723195\nDirected phase difference from z₂·conj(z₁), wrapped to [−π,π]: -0.430000 rad · |Δ| 0.430000 ≤ .25 and both amplitudes ≥ .70 → Rejected."
+    },
+    "covered_final": {
+      "status": "Pending",
+      "local": "Upstream ED-EFC83399 · Still · original clocks 2 and 3 · Fast reversal at 1\nCovered CV-12 · local references (rad): 0.12 / blocked\nFrame 1 · clock 2 · local ref 0.120000 rad · I 0.905819 · Q -0.109223 · |z| 0.912380\nFrame 2 · clock 3 · second read blocked by Covered — no guessed I/Q.\nAngle difference pending — the second frame read is missing or blocked (Pending)."
+    },
+    "cert_Same": {
+      "sealId": "ED-EFC83399",
+      "clocks": [
+        2,
+        3
+      ],
+      "refs": [
+        0.12,
+        0.12
+      ],
+      "angleDifference": 0,
+      "verdict": "Accepted",
+      "frameI_Q": [
+        [
+          0.9123799999999999,
+          0
+        ],
+        [
+          0.7231946965973669,
+          0
+        ]
+      ],
+      "readings": [
+        {
+          "frame": 0,
+          "clock": 2,
+          "reference": 0.12,
+          "I": 0.9058187431803504,
+          "Q": -0.10922302368626423,
+          "amplitude": 0.9123799999999999,
+          "phase": -0.12
+        },
+        {
+          "frame": 1,
+          "clock": 3,
+          "reference": 0.12,
+          "I": 0.7179939401855825,
+          "Q": -0.08657523342931113,
+          "amplitude": 0.7231946965973669,
+          "phase": -0.12000000000000001
+        }
+      ]
+    },
+    "cert_Drifting": {
+      "sealId": "ED-EFC83399",
+      "clocks": [
+        2,
+        3
+      ],
+      "refs": [
+        0.12,
+        0.55
+      ],
+      "angleDifference": -0.4300000000000001,
+      "verdict": "Rejected",
+      "frameI_Q": [
+        [
+          0.9123799999999999,
+          0
+        ],
+        [
+          0.7231946965973669,
+          0
+        ]
+      ],
+      "readings": [
+        {
+          "frame": 0,
+          "clock": 2,
+          "reference": 0.12,
+          "I": 0.9058187431803504,
+          "Q": -0.10922302368626423,
+          "amplitude": 0.9123799999999999,
+          "phase": -0.12
+        },
+        {
+          "frame": 1,
+          "clock": 3,
+          "reference": 0.55,
+          "I": 0.6165412130726394,
+          "Q": -0.37800463194182654,
+          "amplitude": 0.7231946965973669,
+          "phase": -0.55
+        }
+      ]
+    },
+    "cert_Covered": {
+      "sealId": "ED-EFC83399",
+      "clocks": [
+        2,
+        3
+      ],
+      "refs": [
+        0.12,
+        null
+      ],
+      "angleDifference": null,
+      "verdict": "Pending",
+      "frameI_Q": [
+        [
+          0.9123799999999999,
+          0
+        ],
+        [
+          0.7231946965973669,
+          0
+        ]
+      ],
+      "readings": [
+        {
+          "frame": 0,
+          "clock": 2,
+          "reference": 0.12,
+          "I": 0.9058187431803504,
+          "Q": -0.10922302368626423,
+          "amplitude": 0.9123799999999999,
+          "phase": -0.12
+        },
+        null
+      ]
+    },
+    "negative_5_1": {
+      "options": "No adjacent two-frame plan at deadline 5 and material budget 1 clears both amplitudes ≥ .70. The true first piece is kept; nothing is backfilled.",
+      "plan_buttons": 0
+    },
+    "cheap_7_1": [
+      "Soft · reverse@3 · warm@1 · beats 5+6 · material 1 · true |S| 0.731112 / 0.885842"
+    ],
+    "old_single_seal": "ED-F12222DF · clock 2",
+    "old_near_receiver": {
+      "status": "Accepted",
+      "local": "NR-12 · ED-F12222DF\nI 0.905819 · reference 0.12\nQ -0.109223 · reference 0.12\nAmplitude 0.912380 · |Q| / amplitude 0.119712"
+    }
+  },
+  "old_charts_identical_bytes": true,
+  "live_charts_differ_bytes": true,
+  "peaks": {
+    "Still": [
+      6,
+      0.885842
+    ],
+    "Slip": [
+      5,
+      0.896616
+    ]
+  },
+  "ok": true
+}

@@ -1,0 +1,44 @@
+{
+  "format": "echo-dial-pair-voucher",
+  "version": 1,
+  "unit": "rad",
+  "sealId": "ED-F83D02F4",
+  "source": "ED-F83D02F4",
+  "bank": "Still",
+  "serial": "ED-F83D02F4",
+  "pulse": {
+    "kind": "Soft",
+    "clock": 3,
+    "material": 1
+  },
+  "order": {
+    "kind": "Soft",
+    "material": 1,
+    "flip": 3,
+    "startHeat": 1,
+    "clocks": [
+      5,
+      6
+    ],
+    "deadline": 7,
+    "budget": 3
+  },
+  "clocks": [
+    5,
+    6
+  ],
+  "frames": [
+    {
+      "clock": 5,
+      "i": 0.7311117753811697,
+      "q": 0,
+      "amplitude": 0.7311117753811697
+    },
+    {
+      "clock": 6,
+      "i": 0.8858423808639998,
+      "q": 0,
+      "amplitude": 0.8858423808639998
+    }
+  ]
+}

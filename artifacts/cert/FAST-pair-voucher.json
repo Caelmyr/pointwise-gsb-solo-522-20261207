@@ -1,0 +1,44 @@
+{
+  "format": "echo-dial-pair-voucher",
+  "version": 1,
+  "unit": "rad",
+  "sealId": "ED-EFC83399",
+  "source": "ED-EFC83399",
+  "bank": "Still",
+  "serial": "ED-EFC83399",
+  "pulse": {
+    "kind": "Fast",
+    "clock": 1,
+    "material": 3
+  },
+  "order": {
+    "kind": "Fast",
+    "material": 3,
+    "flip": 1,
+    "startHeat": null,
+    "clocks": [
+      2,
+      3
+    ],
+    "deadline": 7,
+    "budget": 3
+  },
+  "clocks": [
+    2,
+    3
+  ],
+  "frames": [
+    {
+      "clock": 2,
+      "i": 0.9123799999999999,
+      "q": 0,
+      "amplitude": 0.9123799999999999
+    },
+    {
+      "clock": 3,
+      "i": 0.7231946965973669,
+      "q": 0,
+      "amplitude": 0.7231946965973669
+    }
+  ]
+}

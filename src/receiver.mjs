@@ -14,3 +14,5 @@ export function check(sealed,readings){
   const ratio=magnitude?Math.abs(second.value)/magnitude:null;
   return {source:sealed.id,status:ratio!==null&&ratio<=.25?'Accepted':'Rejected',magnitude,ratio};
 }
+// Two-frame paired receiver: per-frame local references and conjugate-product angle.
+export { pairSample, pairVerdict, pairCertificate, pairVoucher, wrapAngle, resolvePairStation } from './pairs.mjs';

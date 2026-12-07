@@ -1,0 +1,105 @@
+{
+  "format": "echo-dial-pair-certificate",
+  "version": 1,
+  "unit": "rad",
+  "sealId": "ED-EFC83399",
+  "source": "ED-EFC83399",
+  "bank": "Still",
+  "upstream": {
+    "sealId": "ED-EFC83399",
+    "clocks": [
+      2,
+      3
+    ],
+    "pulse": {
+      "kind": "Fast",
+      "clock": 1,
+      "material": 3
+    },
+    "order": {
+      "kind": "Fast",
+      "material": 3,
+      "flip": 1,
+      "startHeat": null,
+      "clocks": [
+        2,
+        3
+      ],
+      "deadline": 7,
+      "budget": 3
+    },
+    "frames": [
+      {
+        "clock": 2,
+        "i": 0.9123799999999999,
+        "q": 0,
+        "amplitude": 0.9123799999999999
+      },
+      {
+        "clock": 3,
+        "i": 0.7231946965973669,
+        "q": 0,
+        "amplitude": 0.7231946965973669
+      }
+    ]
+  },
+  "station": {
+    "key": "covered",
+    "name": "Covered",
+    "serial": "CV-12"
+  },
+  "localReferences": [
+    0.12,
+    null
+  ],
+  "frames": [
+    {
+      "beat": 1,
+      "clock": 2,
+      "sourceI": 0.9123799999999999,
+      "sourceQ": 0,
+      "sourceAmplitude": 0.9123799999999999,
+      "localReference": 0.12,
+      "measured": {
+        "I": 0.9058187431803504,
+        "Q": -0.10922302368626423,
+        "amplitude": 0.9123799999999999,
+        "phase": -0.12
+      }
+    },
+    {
+      "beat": 2,
+      "clock": 3,
+      "sourceI": 0.7231946965973669,
+      "sourceQ": 0,
+      "sourceAmplitude": 0.7231946965973669,
+      "localReference": null,
+      "measured": null
+    }
+  ],
+  "readings": [
+    {
+      "frame": 0,
+      "clock": 2,
+      "reference": 0.12,
+      "I": 0.9058187431803504,
+      "Q": -0.10922302368626423,
+      "amplitude": 0.9123799999999999,
+      "phase": -0.12
+    },
+    null
+  ],
+  "angleDifference": null,
+  "absoluteAngleDifference": null,
+  "angleTolerance": 0.25,
+  "verdict": "Pending",
+  "verdictDetail": {
+    "source": "ED-EFC83399",
+    "status": "Pending",
+    "amplitudes": null,
+    "delta": null,
+    "absDelta": null,
+    "tolerance": 0.25
+  },
+  "pending": true
+}

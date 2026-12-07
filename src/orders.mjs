@@ -28,3 +28,5 @@ export function orders(state,last,material){
   const frontier=choices.filter(a=>!choices.some(b=>(b.end<=a.end&&b.material<a.material)||(b.end<a.end&&b.material<=a.material)));
   return {all:choices,frontier};
 }
+// Two-frame adjacent-pair planning shares the same docket conventions.
+export { pairOrders } from './pairs.mjs';
